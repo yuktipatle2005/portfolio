@@ -1,0 +1,36 @@
+.contact{
+    padding:80px 10%;
+    text-align:center;
+    background:#111827;
+    color:white;
+}
+
+.contact h2{
+    color:#60a5fa;
+    margin-bottom:40px;
+    font-size:42px;
+}
+
+.contact-box{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.contact-box p{
+
+    margin:20px;
+
+    font-size:20px;
+
+}
+
+.contact-box a{
+
+    color:#60a5fa;
+
+    text-decoration:none;
+
+}

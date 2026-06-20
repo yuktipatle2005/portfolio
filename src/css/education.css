@@ -1,0 +1,20 @@
+.education{
+    padding:80px 10%;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+}
+
+.education h2{
+    font-size:42px;
+    color:#60a5fa;
+    margin-bottom:40px;
+}
+
+.education-card{
+    background:#1e293b;
+    padding:25px;
+    margin:20px auto;
+    border-radius:12px;
+    max-width:700px;
+}
